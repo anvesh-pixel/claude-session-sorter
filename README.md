@@ -1,3 +1,5 @@
+<p align="center"><img src="docs/banner.svg" width="100%" alt="Session Sorter: tidies Claude chats into sidebar sections"></p>
+
 # session-sorter
 
 A Claude Code mod that keeps the desktop app's Code-tab sidebar organized. After Claude finishes its first response in a new session, it asks once which sidebar section the session belongs in, based on what the session is about:
@@ -31,3 +33,7 @@ In the desktop app, where `/plugin` does not run: click **+** next to the prompt
 
 - `hooks/register.ts` — a `prompt.submit` hook that, on the first prompt of a new session, attaches a note telling Claude to run the sorter after it has handled the request.
 - `skills/session-sorter/SKILL.md` — the procedure: read the sidebar sections, recommend one, ask, then file the session with the app's sidebar tools.
+
+---
+
+Made by [Anveshh](https://github.com/anvesh-pixel). See my other little helpers there.
