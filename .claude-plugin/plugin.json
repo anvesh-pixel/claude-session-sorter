@@ -1,7 +1,7 @@
 {
   "name": "session-sorter",
-  "version": "0.2.0",
-  "description": "After the first response in a new Claude Code desktop session, asks which sidebar section to file the session under.",
+  "version": "0.4.0",
+  "description": "After the first response in a new Claude Code desktop session, asks which sidebar section to file the session under, or files it for you if you turn that on.",
   "author": { "name": "anvesh-pixel" },
   "repository": "https://github.com/anvesh-pixel/claude-session-sorter",
   "license": "MIT"
